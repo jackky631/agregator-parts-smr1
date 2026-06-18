@@ -1,0 +1,346 @@
+/* ============================================ */
+/* ФОРМА ТОВАРА */
+/* ============================================ */
+
+.admin-product-form {
+	padding: 0;
+}
+
+.admin-form-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 32px;
+}
+
+.admin-form-title {
+	font-size: 24px;
+	font-weight: 700;
+	color: #f7fbfd;
+}
+
+.admin-form-back {
+	padding: 8px 20px;
+	background: transparent;
+	border: 1px solid rgba(247, 251, 253, 0.1);
+	border-radius: 8px;
+	color: rgba(247, 251, 253, 0.5);
+	font-size: 14px;
+	cursor: pointer;
+	transition: all 0.3s;
+	font-family: 'Roboto', sans-serif;
+}
+
+.admin-form-back:hover {
+	border-color: rgba(249, 108, 10, 0.3);
+	color: #f96c0a;
+}
+
+/* ============================================ */
+/* СЕКЦИИ ФОРМЫ */
+/* ============================================ */
+
+.admin-form {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+}
+
+.admin-form-section {
+	background: rgba(247, 251, 253, 0.03);
+	border: 1px solid rgba(247, 251, 253, 0.06);
+	border-radius: 12px;
+	padding: 24px;
+}
+
+.admin-form-section-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+}
+
+.admin-form-section-title {
+	font-size: 18px;
+	font-weight: 600;
+	color: #f7fbfd;
+	margin: 0;
+}
+
+/* ============================================ */
+/* ПОЛЯ ФОРМЫ */
+/* ============================================ */
+
+.admin-form-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+
+.admin-form-group {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.admin-form-group label {
+	font-size: 13px;
+	font-weight: 500;
+	color: rgba(247, 251, 253, 0.5);
+}
+
+.admin-form-group input,
+.admin-form-group textarea,
+.admin-form-group select {
+	padding: 10px 14px;
+	background: rgba(247, 251, 253, 0.05);
+	border: 1px solid rgba(247, 251, 253, 0.08);
+	border-radius: 8px;
+	color: #f7fbfd;
+	font-size: 14px;
+	font-family: 'Roboto', sans-serif;
+	transition: all 0.3s;
+	outline: none;
+}
+
+.admin-form-group input:focus,
+.admin-form-group textarea:focus,
+.admin-form-group select:focus {
+	border-color: #f96c0a;
+	box-shadow: 0 0 0 3px rgba(249, 108, 10, 0.1);
+}
+
+.admin-form-group input::placeholder,
+.admin-form-group textarea::placeholder {
+	color: rgba(247, 251, 253, 0.2);
+}
+
+.admin-form-group textarea {
+	resize: vertical;
+	min-height: 80px;
+}
+
+.admin-form-group input[type="number"]::-webkit-outer-spin-button,
+.admin-form-group input[type="number"]::-webkit-inner-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+.admin-form-group input[type="number"] {
+	-moz-appearance: textfield;
+}
+
+.admin-form-checkbox {
+	flex-direction: row;
+	align-items: center;
+	gap: 10px;
+	padding-top: 8px;
+}
+
+.admin-form-checkbox label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
+	color: rgba(247, 251, 253, 0.6);
+}
+
+.admin-form-checkbox input[type="checkbox"] {
+	width: 18px;
+	height: 18px;
+	accent-color: #f96c0a;
+	cursor: pointer;
+}
+
+/* ============================================ */
+/* ХАРАКТЕРИСТИКИ (динамические) */
+/* ============================================ */
+
+.admin-form-spec-row {
+	display: grid;
+	grid-template-columns: 1fr 1fr auto;
+	gap: 12px;
+	align-items: end;
+	padding: 12px 0;
+	border-bottom: 1px solid rgba(247, 251, 253, 0.04);
+}
+
+.admin-form-spec-row:last-child {
+	border-bottom: none;
+}
+
+/* ============================================ */
+/* ПРОДАВЦЫ (динамические) */
+/* ============================================ */
+
+.admin-form-seller-block {
+	background: rgba(247, 251, 253, 0.02);
+	border: 1px solid rgba(247, 251, 253, 0.05);
+	border-radius: 10px;
+	padding: 16px;
+	margin-bottom: 16px;
+}
+
+.admin-form-seller-block:last-child {
+	margin-bottom: 0;
+}
+
+.admin-form-seller-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 16px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid rgba(247, 251, 253, 0.05);
+}
+
+.admin-form-seller-number {
+	font-size: 14px;
+	font-weight: 600;
+	color: rgba(247, 251, 253, 0.4);
+}
+
+.admin-remove-btn {
+	padding: 4px 12px;
+	background: transparent;
+	border: 1px solid rgba(249, 108, 10, 0.2);
+	border-radius: 6px;
+	color: rgba(249, 108, 10, 0.5);
+	font-size: 13px;
+	cursor: pointer;
+	transition: all 0.3s;
+	font-family: 'Roboto', sans-serif;
+}
+
+.admin-remove-btn:hover:not(:disabled) {
+	background: rgba(249, 108, 10, 0.1);
+	border-color: rgba(249, 108, 10, 0.3);
+	color: #f96c0a;
+}
+
+.admin-remove-btn:disabled {
+	opacity: 0.3;
+	cursor: not-allowed;
+}
+
+.admin-add-btn-small {
+	padding: 6px 16px;
+	background: rgba(249, 108, 10, 0.1);
+	border: 1px solid rgba(249, 108, 10, 0.2);
+	border-radius: 6px;
+	color: #f96c0a;
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.3s;
+	font-family: 'Roboto', sans-serif;
+}
+
+.admin-add-btn-small:hover {
+	background: rgba(249, 108, 10, 0.15);
+	border-color: rgba(249, 108, 10, 0.3);
+}
+
+/* ============================================ */
+/* КНОПКИ ОТПРАВКИ */
+/* ============================================ */
+
+.admin-form-actions {
+	display: flex;
+	gap: 12px;
+	margin-top: 8px;
+}
+
+.admin-form-submit {
+	padding: 12px 40px;
+	background: #f96c0a;
+	border: none;
+	border-radius: 8px;
+	color: #05141b;
+	font-size: 16px;
+	font-weight: 700;
+	cursor: pointer;
+	transition: all 0.3s;
+	font-family: 'Roboto', sans-serif;
+}
+
+.admin-form-submit:hover {
+	background: #ff8833;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 25px rgba(249, 108, 10, 0.3);
+}
+
+.admin-form-cancel {
+	padding: 12px 32px;
+	background: transparent;
+	border: 1px solid rgba(247, 251, 253, 0.1);
+	border-radius: 8px;
+	color: rgba(247, 251, 253, 0.5);
+	font-size: 16px;
+	cursor: pointer;
+	transition: all 0.3s;
+	font-family: 'Roboto', sans-serif;
+}
+
+.admin-form-cancel:hover {
+	border-color: rgba(247, 251, 253, 0.2);
+	color: rgba(247, 251, 253, 0.7);
+}
+
+/* ============================================ */
+/* АДАПТИВ */
+/* ============================================ */
+
+@media (max-width: 768px) {
+	.admin-form-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.admin-form-spec-row {
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.admin-form-section {
+		padding: 16px;
+	}
+
+	.admin-form-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 12px;
+	}
+}
+
+@media (max-width: 480px) {
+	.admin-form-spec-row {
+		grid-template-columns: 1fr;
+		gap: 8px;
+		padding: 8px 0;
+	}
+
+	.admin-form-seller-block {
+		padding: 12px;
+	}
+
+	.admin-form-actions {
+		flex-direction: column;
+	}
+
+	.admin-form-submit,
+	.admin-form-cancel {
+		width: 100%;
+		text-align: center;
+	}
+
+	.admin-form-section-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 8px;
+	}
+
+	.admin-form-seller-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 8px;
+	}
+}

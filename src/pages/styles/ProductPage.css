@@ -1,0 +1,629 @@
+/* ============================================ */
+/* СТРАНИЦА ТОВАРА */
+/* ============================================ */
+
+.product-page {
+	padding: 20px 0 60px;
+}
+
+/* ============================================ */
+/* ХЛЕБНЫЕ КРОШКИ */
+/* ============================================ */
+
+.breadcrumbs {
+	font-size: 14px;
+	color: rgba(247, 251, 253, 0.4);
+	margin-bottom: 32px;
+}
+
+.breadcrumbs a {
+	color: rgba(247, 251, 253, 0.6);
+	text-decoration: none;
+	transition: color 0.3s;
+}
+
+.breadcrumbs a:hover {
+	color: #f96c0a;
+}
+
+.breadcrumb-current {
+	color: rgba(247, 251, 253, 0.8);
+}
+
+/* ============================================ */
+/* ОСНОВНОЙ БЛОК */
+/* ============================================ */
+
+.product-detail {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 60px;
+	align-items: start;
+}
+
+/* ============================================ */
+/* ЛЕВАЯ ЧАСТЬ - ИЗОБРАЖЕНИЕ */
+/* ============================================ */
+
+.product-detail-image {
+	position: relative;
+}
+
+.product-detail-image-wrapper {
+	background: rgba(247, 251, 253, 0.03);
+	border: 1px solid rgba(247, 251, 253, 0.06);
+	border-radius: 16px;
+	aspect-ratio: 4/3;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 120px;
+}
+
+/* ============================================ */
+/* ПРАВАЯ ЧАСТЬ - ИНФОРМАЦИЯ */
+/* ============================================ */
+
+.product-detail-info {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.product-detail-manufacturer {
+	font-size: 14px;
+	font-weight: 500;
+	color: rgba(247, 251, 253, 0.4);
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.product-detail-name {
+	font-size: 32px;
+	font-weight: 700;
+	color: #f7fbfd;
+	line-height: 1.2;
+	margin: 0;
+}
+
+.product-detail-model {
+	font-size: 14px;
+	color: rgba(247, 251, 253, 0.4);
+}
+
+.product-detail-sku {
+	font-size: 14px;
+	color: rgba(247, 251, 253, 0.3);
+}
+
+/* ============================================ */
+/* ЦЕНЫ */
+/* ============================================ */
+
+.product-detail-prices {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 16px 0;
+	border-top: 1px solid rgba(247, 251, 253, 0.06);
+	border-bottom: 1px solid rgba(247, 251, 253, 0.06);
+}
+
+.product-detail-price {
+	font-size: 36px;
+	font-weight: 700;
+	color: #f96c0a;
+}
+
+.product-detail-price.out-of-stock {
+	color: rgba(247, 251, 253, 0.3);
+}
+
+.product-detail-offers-count {
+	font-size: 16px;
+	font-weight: 400;
+	color: rgba(247, 251, 253, 0.4);
+}
+
+/* ============================================ */
+/* ПРОДАВЦЫ */
+/* ============================================ */
+
+.product-sellers {
+	margin: 8px 0;
+}
+
+.product-sellers h3 {
+	font-size: 16px;
+	font-weight: 600;
+	color: rgba(247, 251, 253, 0.6);
+	margin-bottom: 12px;
+}
+
+.sellers-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	max-height: 300px;
+	overflow-y: auto;
+	padding-right: 4px;
+}
+
+/* Скроллбар для списка продавцов */
+.sellers-list::-webkit-scrollbar {
+	width: 4px;
+}
+
+.sellers-list::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.sellers-list::-webkit-scrollbar-thumb {
+	background: rgba(249, 108, 10, 0.3);
+	border-radius: 2px;
+}
+
+.sellers-list::-webkit-scrollbar-thumb:hover {
+	background: rgba(249, 108, 10, 0.5);
+}
+
+/* Карточка продавца */
+.seller-item {
+	background: rgba(247, 251, 253, 0.03);
+	border: 1px solid rgba(247, 251, 253, 0.06);
+	border-radius: 10px;
+	padding: 12px 16px;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.seller-item:hover {
+	background: rgba(249, 108, 10, 0.05);
+	border-color: rgba(249, 108, 10, 0.2);
+}
+
+.seller-item.active {
+	border-color: #f96c0a;
+	background: rgba(249, 108, 10, 0.08);
+}
+
+/* Шапка продавца */
+.seller-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 6px;
+}
+
+.seller-name {
+	font-size: 14px;
+	font-weight: 500;
+	color: #f7fbfd;
+}
+
+.seller-verified {
+	font-size: 11px;
+	color: #4ade80;
+	margin-left: 8px;
+}
+
+.seller-rating {
+	font-size: 13px;
+	color: #f96c0a;
+}
+
+/* Детали продавца */
+.seller-details {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.seller-price {
+	font-size: 18px;
+	font-weight: 700;
+	color: #f96c0a;
+}
+
+.seller-city {
+	font-size: 13px;
+	color: rgba(247, 251, 253, 0.5);
+}
+
+.seller-stock {
+	font-size: 13px;
+	color: rgba(247, 251, 253, 0.5);
+}
+
+.seller-delivery {
+	font-size: 13px;
+	color: rgba(247, 251, 253, 0.4);
+}
+
+/* ============================================ */
+/* ВЫБРАННЫЙ ПРОДАВЕЦ */
+/* ============================================ */
+
+.product-detail-selected-seller {
+	background: rgba(249, 108, 10, 0.08);
+	border: 1px solid rgba(249, 108, 10, 0.2);
+	border-radius: 10px;
+	padding: 14px 16px;
+	margin: 4px 0;
+}
+
+.selected-seller-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 6px;
+}
+
+.selected-seller-price {
+	font-size: 22px;
+	font-weight: 700;
+	color: #f96c0a;
+}
+
+.selected-seller-name {
+	font-size: 14px;
+	font-weight: 500;
+	color: rgba(247, 251, 253, 0.8);
+}
+
+.selected-seller-details {
+	display: flex;
+	gap: 16px;
+	font-size: 13px;
+	color: rgba(247, 251, 253, 0.5);
+	flex-wrap: wrap;
+}
+
+/* ============================================ */
+/* КНОПКИ ДЕЙСТВИЙ */
+/* ============================================ */
+
+.product-detail-actions {
+	display: flex;
+	gap: 12px;
+	margin-top: 4px;
+}
+
+.product-detail-cart-btn {
+	flex: 1;
+	padding: 14px 32px;
+	background: #f96c0a;
+	border: none;
+	border-radius: 10px;
+	color: #05141b;
+	font-size: 16px;
+	font-weight: 700;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	font-family: 'Roboto', sans-serif;
+}
+
+.product-detail-cart-btn:hover:not(:disabled) {
+	background: #ff8833;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 25px rgba(249, 108, 10, 0.3);
+}
+
+.product-detail-cart-btn:disabled {
+	opacity: 0.4;
+	cursor: not-allowed;
+}
+
+.product-detail-cart-btn:disabled:hover {
+	transform: none;
+	box-shadow: none;
+}
+
+.product-detail-favorite-btn {
+	width: 52px;
+	height: 52px;
+	background: rgba(247, 251, 253, 0.05);
+	border: 1px solid rgba(247, 251, 253, 0.08);
+	border-radius: 10px;
+	color: rgba(247, 251, 253, 0.5);
+	font-size: 22px;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.product-detail-favorite-btn:hover {
+	background: rgba(249, 108, 10, 0.1);
+	border-color: rgba(249, 108, 10, 0.3);
+	color: #f96c0a;
+}
+
+/* ============================================ */
+/* ОПИСАНИЕ И ХАРАКТЕРИСТИКИ */
+/* ============================================ */
+
+.product-detail-description {
+	margin: 4px 0;
+}
+
+.product-detail-description h3 {
+	font-size: 16px;
+	font-weight: 600;
+	color: rgba(247, 251, 253, 0.6);
+	margin-bottom: 8px;
+}
+
+.product-detail-description p {
+	font-size: 16px;
+	font-weight: 300;
+	color: rgba(247, 251, 253, 0.7);
+	line-height: 1.6;
+	margin: 0;
+}
+
+.product-detail-specs {
+	margin: 8px 0;
+}
+
+.product-detail-specs h3 {
+	font-size: 16px;
+	font-weight: 600;
+	color: rgba(247, 251, 253, 0.6);
+	margin-bottom: 8px;
+}
+
+.specs-list {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 4px 16px;
+}
+
+.spec-item {
+	display: flex;
+	gap: 8px;
+	padding: 4px 0;
+	border-bottom: 1px solid rgba(247, 251, 253, 0.03);
+}
+
+.spec-label {
+	font-size: 14px;
+	color: rgba(247, 251, 253, 0.4);
+	min-width: 80px;
+}
+
+.spec-value {
+	font-size: 14px;
+	color: rgba(247, 251, 253, 0.8);
+}
+
+/* ============================================ */
+/* МЕТА-ИНФОРМАЦИЯ */
+/* ============================================ */
+
+.product-detail-meta {
+	margin-top: 8px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 16px 0;
+	border-top: 1px solid rgba(247, 251, 253, 0.06);
+}
+
+.meta-item {
+	font-size: 14px;
+	display: flex;
+	gap: 8px;
+}
+
+.meta-label {
+	color: rgba(247, 251, 253, 0.4);
+	min-width: 120px;
+}
+
+.meta-value {
+	color: rgba(247, 251, 253, 0.8);
+}
+
+/* ============================================ */
+/* КНОПКА НАЗАД */
+/* ============================================ */
+
+.back-link {
+	display: inline-block;
+	color: #f96c0a;
+	text-decoration: none;
+	font-weight: 500;
+	transition: color 0.3s;
+}
+
+.back-link:hover {
+	color: #ff8833;
+}
+
+/* ============================================ */
+/* АДАПТИВ */
+/* ============================================ */
+
+/* Планшеты */
+@media (max-width: 968px) {
+	.product-detail {
+		grid-template-columns: 1fr;
+		gap: 32px;
+	}
+
+	.product-detail-image-wrapper {
+		aspect-ratio: 16/9;
+		font-size: 80px;
+	}
+
+	.product-detail-name {
+		font-size: 26px;
+	}
+
+	.product-detail-price {
+		font-size: 30px;
+	}
+
+	.specs-list {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Телефоны */
+@media (max-width: 480px) {
+	.product-page {
+		padding: 12px 0 40px;
+	}
+
+	.product-detail {
+		gap: 20px;
+	}
+
+	.product-detail-image-wrapper {
+		font-size: 60px;
+	}
+
+	.product-detail-name {
+		font-size: 22px;
+	}
+
+	.product-detail-price {
+		font-size: 26px;
+	}
+
+	.product-detail-prices {
+		padding: 12px 0;
+		flex-wrap: wrap;
+	}
+
+	/* Кнопки */
+	.product-detail-actions {
+		flex-direction: column;
+	}
+
+	.product-detail-favorite-btn {
+		width: 100%;
+		height: 48px;
+	}
+
+	/* Продавцы */
+	.seller-details {
+		gap: 8px;
+	}
+
+	.seller-price {
+		font-size: 16px;
+	}
+
+	.seller-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 4px;
+	}
+
+	.selected-seller-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 4px;
+	}
+
+	.selected-seller-details {
+		gap: 8px;
+	}
+
+	/* Мета */
+	.meta-item {
+		flex-direction: column;
+		gap: 2px;
+	}
+
+	.meta-label {
+		min-width: auto;
+	}
+
+	/* Характеристики */
+	.specs-list {
+		grid-template-columns: 1fr;
+	}
+
+	.spec-item {
+		flex-direction: column;
+		gap: 2px;
+	}
+
+	.spec-label {
+		min-width: auto;
+		font-size: 12px;
+	}
+
+	.spec-value {
+		font-size: 13px;
+	}
+
+	/* Хлебные крошки */
+	.breadcrumbs {
+		font-size: 12px;
+		margin-bottom: 16px;
+	}
+
+	/* Список продавцов */
+	.sellers-list {
+		max-height: 200px;
+	}
+
+	.seller-item {
+		padding: 10px 12px;
+	}
+
+	.seller-details {
+		gap: 6px;
+	}
+
+	.seller-delivery {
+		font-size: 12px;
+	}
+
+	.product-detail-selected-seller {
+		padding: 12px;
+	}
+
+	.selected-seller-price {
+		font-size: 20px;
+	}
+}
+
+/* Очень маленькие экраны */
+@media (max-width: 360px) {
+	.product-detail-name {
+		font-size: 18px;
+	}
+
+	.product-detail-price {
+		font-size: 22px;
+	}
+
+	.product-detail-offers-count {
+		font-size: 13px;
+	}
+
+	.seller-item {
+		padding: 8px 10px;
+	}
+
+	.seller-name {
+		font-size: 13px;
+	}
+
+	.seller-price {
+		font-size: 14px;
+	}
+
+	.product-detail-cart-btn {
+		font-size: 14px;
+		padding: 12px 20px;
+	}
+}

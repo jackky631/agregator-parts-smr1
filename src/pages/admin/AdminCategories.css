@@ -1,0 +1,134 @@
+/* ============================================ */
+/* УПРАВЛЕНИЕ КАТЕГОРИЯМИ */
+/* ============================================ */
+
+.admin-categories {
+	padding: 0;
+}
+
+.admin-categories-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 24px;
+}
+
+/* ============================================ */
+/* ФОРМА КАТЕГОРИИ */
+/* ============================================ */
+
+.admin-category-form {
+	background: rgba(247, 251, 253, 0.03);
+	border: 1px solid rgba(247, 251, 253, 0.06);
+	border-radius: 12px;
+	padding: 20px 24px;
+	margin-bottom: 24px;
+}
+
+.admin-category-form-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 0.7fr 1fr;
+	gap: 16px;
+	align-items: end;
+}
+
+.admin-form-actions-inline {
+	display: flex;
+	align-items: end;
+}
+
+.admin-form-submit-small {
+	padding: 10px 24px;
+	background: #f96c0a;
+	border: none;
+	border-radius: 8px;
+	color: #05141b;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.3s;
+	font-family: 'Roboto', sans-serif;
+	width: 100%;
+	white-space: nowrap;
+}
+
+.admin-form-submit-small:hover {
+	background: #ff8833;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 25px rgba(249, 108, 10, 0.3);
+}
+
+/* ============================================ */
+/* ИНЛАЙН РЕДАКТИРОВАНИЕ */
+/* ============================================ */
+
+.admin-inline-input {
+	padding: 4px 8px;
+	background: rgba(247, 251, 253, 0.05);
+	border: 1px solid rgba(247, 251, 253, 0.08);
+	border-radius: 4px;
+	color: #f7fbfd;
+	font-size: 14px;
+	font-family: 'Roboto', sans-serif;
+	outline: none;
+	width: 100%;
+	min-width: 80px;
+}
+
+.admin-inline-input:focus {
+	border-color: #f96c0a;
+	box-shadow: 0 0 0 3px rgba(249, 108, 10, 0.1);
+}
+
+.admin-cell-icon {
+	font-size: 24px;
+	text-align: center;
+}
+
+.admin-action-btn.save {
+	color: #4ade80;
+}
+
+.admin-action-btn.save:hover {
+	background: rgba(74, 222, 128, 0.1);
+	border-color: rgba(74, 222, 128, 0.3);
+}
+
+.admin-action-btn.cancel {
+	color: rgba(247, 251, 253, 0.3);
+}
+
+.admin-action-btn.cancel:hover {
+	background: rgba(247, 251, 253, 0.05);
+	border-color: rgba(247, 251, 253, 0.1);
+}
+
+/* ============================================ */
+/* АДАПТИВ */
+/* ============================================ */
+
+@media (max-width: 1024px) {
+	.admin-category-form-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+@media (max-width: 768px) {
+	.admin-category-form-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.admin-categories-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 12px;
+	}
+
+	.admin-category-form {
+		padding: 16px;
+	}
+
+	.admin-form-actions-inline {
+		margin-top: 4px;
+	}
+}

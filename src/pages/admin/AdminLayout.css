@@ -1,0 +1,160 @@
+.admin-layout {
+	display: flex;
+	min-height: 100vh;
+	background: #05141b;
+}
+
+/* Сайдбар */
+.admin-sidebar {
+	width: 240px;
+	background: rgba(247, 251, 253, 0.03);
+	border-right: 1px solid rgba(247, 251, 253, 0.06);
+	padding: 24px 20px;
+	display: flex;
+	flex-direction: column;
+	position: sticky;
+	top: 0;
+	height: 100vh;
+}
+
+.admin-sidebar-logo {
+	margin-bottom: 32px;
+	padding-bottom: 16px;
+	border-bottom: 1px solid rgba(247, 251, 253, 0.06);
+}
+
+.sidebar-logo-drill {
+	font-size: 24px;
+	font-weight: 900;
+	color: #f96c0a;
+}
+
+.sidebar-logo-thrill {
+	font-size: 24px;
+	font-weight: 900;
+	color: #f7fbfd;
+}
+
+.sidebar-logo-sub {
+	display: block;
+	font-size: 11px;
+	font-weight: 300;
+	color: rgba(247, 251, 253, 0.3);
+	margin-top: 2px;
+}
+
+.admin-sidebar-nav {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	flex: 1;
+}
+
+.sidebar-link {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 10px 14px;
+	border-radius: 8px;
+	color: rgba(247, 251, 253, 0.5);
+	text-decoration: none;
+	transition: all 0.3s;
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.sidebar-link:hover {
+	background: rgba(247, 251, 253, 0.05);
+	color: #f7fbfd;
+}
+
+.sidebar-link.active {
+	background: rgba(249, 108, 10, 0.1);
+	color: #f96c0a;
+}
+
+.sidebar-icon {
+	font-size: 18px;
+}
+
+.sidebar-logout {
+	margin-top: auto;
+	padding: 10px 14px;
+	background: transparent;
+	border: 1px solid rgba(249, 108, 10, 0.2);
+	border-radius: 8px;
+	color: rgba(247, 251, 253, 0.4);
+	font-size: 14px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.3s;
+	font-family: 'Roboto', sans-serif;
+	text-align: left;
+}
+
+.sidebar-logout:hover {
+	border-color: rgba(249, 108, 10, 0.3);
+	color: #f96c0a;
+	background: rgba(249, 108, 10, 0.05);
+}
+
+/* Контент */
+.admin-content {
+	flex: 1;
+	padding: 30px 40px;
+	overflow-y: auto;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+	.admin-sidebar {
+		width: 200px;
+		padding: 16px 12px;
+	}
+
+	.admin-content {
+		padding: 20px;
+	}
+
+	.sidebar-logo-drill,
+	.sidebar-logo-thrill {
+		font-size: 20px;
+	}
+
+	.sidebar-link {
+		font-size: 13px;
+		padding: 8px 10px;
+	}
+}
+
+@media (max-width: 480px) {
+	.admin-sidebar {
+		width: 60px;
+		padding: 12px 8px;
+	}
+
+	.admin-sidebar-logo span,
+	.sidebar-link span:not(.sidebar-icon),
+	.sidebar-logout {
+		display: none;
+	}
+
+	.admin-content {
+		padding: 12px;
+	}
+
+	.sidebar-link {
+		justify-content: center;
+		padding: 10px;
+	}
+
+	.sidebar-icon {
+		font-size: 22px;
+	}
+
+	.sidebar-logout {
+		justify-content: center;
+		padding: 10px;
+		font-size: 22px;
+	}
+}

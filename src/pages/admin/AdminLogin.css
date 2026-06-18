@@ -1,0 +1,139 @@
+.admin-login-page {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #05141b;
+	padding: 20px;
+}
+
+.admin-login-container {
+	width: 100%;
+	max-width: 400px;
+	background: rgba(247, 251, 253, 0.03);
+	border: 1px solid rgba(247, 251, 253, 0.08);
+	border-radius: 16px;
+	padding: 40px 36px;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.admin-login-logo {
+	text-align: center;
+	margin-bottom: 32px;
+}
+
+.login-logo-drill {
+	font-size: 32px;
+	font-weight: 900;
+	color: #f96c0a;
+}
+
+.login-logo-thrill {
+	font-size: 32px;
+	font-weight: 900;
+	color: #f7fbfd;
+}
+
+.login-logo-sub {
+	display: block;
+	font-size: 14px;
+	font-weight: 300;
+	color: rgba(247, 251, 253, 0.3);
+	margin-top: 4px;
+}
+
+.admin-login-form .form-group {
+	margin-bottom: 20px;
+}
+
+.admin-login-form label {
+	display: block;
+	font-size: 14px;
+	font-weight: 500;
+	color: rgba(247, 251, 253, 0.6);
+	margin-bottom: 6px;
+}
+
+.admin-login-form input {
+	width: 100%;
+	padding: 12px 16px;
+	background: rgba(247, 251, 253, 0.05);
+	border: 1px solid rgba(247, 251, 253, 0.08);
+	border-radius: 8px;
+	color: #f7fbfd;
+	font-size: 15px;
+	font-family: 'Roboto', sans-serif;
+	transition: all 0.3s;
+	outline: none;
+}
+
+.admin-login-form input:focus {
+	border-color: #f96c0a;
+	box-shadow: 0 0 0 3px rgba(249, 108, 10, 0.1);
+}
+
+.login-btn {
+	width: 100%;
+	padding: 14px 0;
+	background: #f96c0a;
+	border: none;
+	border-radius: 8px;
+	color: #05141b;
+	font-size: 16px;
+	font-weight: 700;
+	cursor: pointer;
+	transition: all 0.3s;
+	font-family: 'Roboto', sans-serif;
+}
+
+.login-btn:hover {
+	background: #ff8833;
+	transform: translateY(-2px);
+	box-shadow: 0 8px 25px rgba(249, 108, 10, 0.3);
+}
+
+.login-btn:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+	transform: none;
+}
+
+.login-error {
+	background: rgba(249, 108, 10, 0.1);
+	border: 1px solid rgba(249, 108, 10, 0.2);
+	border-radius: 8px;
+	padding: 10px 14px;
+	color: #f96c0a;
+	font-size: 14px;
+	margin-bottom: 20px;
+}
+
+.login-hint {
+	margin-top: 20px;
+	padding: 16px;
+	background: rgba(247, 251, 253, 0.03);
+	border-radius: 8px;
+	text-align: center;
+	font-size: 13px;
+	color: rgba(247, 251, 253, 0.3);
+}
+
+.login-hint p {
+	margin: 2px 0;
+}
+
+.login-hint strong {
+	color: rgba(247, 251, 253, 0.5);
+}
+
+/* Адаптив */
+@media (max-width: 480px) {
+	.admin-login-container {
+		padding: 28px 20px;
+	}
+
+	.login-logo-drill,
+	.login-logo-thrill {
+		font-size: 26px;
+	}
+}

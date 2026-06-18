@@ -1,0 +1,388 @@
+/* ============================================ */
+/* ПОЛНЫЙ CSS ДЛЯ SEARCHBAR С ПОДСКАЗКАМИ */
+/* ============================================ */
+
+/* Обертка для позиционирования дропдауна */
+.search-wrapper {
+	position: relative !important;
+	flex: 1;
+	max-width: 500px;
+	z-index: 9999 !important;
+}
+
+/* Основная поисковая строка */
+.search-bar {
+	display: flex;
+	align-items: center;
+	background: rgba(247, 251, 253, 0.05);
+	border: 1px solid rgba(247, 251, 253, 0.08);
+	border-radius: 10px;
+	overflow: hidden;
+	transition: all 0.3s;
+	width: 100%;
+}
+
+.search-bar:focus-within {
+	border-color: #f96c0a;
+	box-shadow: 0 0 0 3px rgba(249, 108, 10, 0.1);
+}
+
+/* Поле ввода */
+.search-bar-input {
+	flex: 1;
+	padding: 12px 16px;
+	background: transparent;
+	border: none;
+	outline: none;
+	color: #f7fbfd;
+	font-size: 15px;
+	font-family: 'Roboto', sans-serif;
+	min-width: 0;
+}
+
+.search-bar-input::placeholder {
+	color: rgba(247, 251, 253, 0.3);
+}
+
+/* Кнопка очистки */
+.search-bar-clear {
+	background: transparent;
+	border: none;
+	color: rgba(247, 251, 253, 0.3);
+	cursor: pointer;
+	padding: 8px 4px 8px 8px;
+	font-size: 16px;
+	transition: all 0.3s;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.search-bar-clear:hover {
+	color: #f96c0a;
+	transform: scale(1.1);
+}
+
+/* Кнопка поиска (лупа) */
+.search-bar-btn {
+	padding: 12px 18px;
+	background: transparent;
+	border: none;
+	color: rgba(247, 251, 253, 0.5);
+	cursor: pointer;
+	transition: all 0.3s;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.search-bar-btn:hover {
+	color: #f96c0a;
+}
+
+.search-bar-btn svg {
+	display: block;
+}
+
+/* ============================================ */
+/* ВЫПАДАЮЩИЙ СПИСОК ПОДСКАЗОК (Portal) */
+/* ============================================ */
+
+/* Стили для портала задаются инлайн, но здесь добавляем скроллбар и анимацию */
+.suggestions-dropdown-portal {
+	animation: slideDown 0.15s ease-out;
+}
+
+.suggestions-dropdown-portal::-webkit-scrollbar {
+	width: 4px;
+}
+
+.suggestions-dropdown-portal::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.suggestions-dropdown-portal::-webkit-scrollbar-thumb {
+	background: rgba(249, 108, 10, 0.3);
+	border-radius: 2px;
+}
+
+.suggestions-dropdown-portal::-webkit-scrollbar-thumb:hover {
+	background: rgba(249, 108, 10, 0.5);
+}
+
+/* Анимация появления */
+@keyframes slideDown {
+	from {
+		opacity: 0;
+		transform: translateY(-8px);
+	}
+
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Заголовок подсказок */
+.suggestions-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px 16px;
+	border-bottom: 1px solid rgba(247, 251, 253, 0.05);
+	background: rgba(0, 0, 0, 0.2);
+}
+
+.suggestions-title {
+	font-size: 11px;
+	font-weight: 600;
+	color: rgba(247, 251, 253, 0.3);
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+.suggestions-count {
+	font-size: 11px;
+	color: rgba(247, 251, 253, 0.2);
+}
+
+/* Элемент подсказки */
+.suggestion-item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 10px 16px;
+	cursor: pointer;
+	transition: all 0.15s ease;
+	border-bottom: 1px solid rgba(247, 251, 253, 0.03);
+	background: transparent;
+}
+
+.suggestion-item:last-child {
+	border-bottom: none;
+}
+
+.suggestion-item:hover,
+.suggestion-item.active {
+	background: rgba(249, 108, 10, 0.08);
+}
+
+/* Иконка товара в подсказке */
+.suggestion-image {
+	width: 40px;
+	height: 40px;
+	background: rgba(247, 251, 253, 0.05);
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 20px;
+	flex-shrink: 0;
+	transition: transform 0.2s;
+}
+
+.suggestion-item:hover .suggestion-image,
+.suggestion-item.active .suggestion-image {
+	transform: scale(1.05);
+}
+
+/* Информация о товаре в подсказке */
+.suggestion-info {
+	flex: 1;
+	min-width: 0;
+}
+
+.suggestion-name {
+	font-size: 14px;
+	font-weight: 500;
+	color: #f7fbfd;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+/* Подсветка совпадения */
+.highlight-text {
+	color: #f96c0a;
+	font-weight: 700;
+}
+
+/* Детали подсказки */
+.suggestion-details {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-top: 2px;
+	flex-wrap: wrap;
+}
+
+.suggestion-manufacturer {
+	font-size: 12px;
+	color: rgba(247, 251, 253, 0.3);
+}
+
+.suggestion-price {
+	font-size: 13px;
+	font-weight: 600;
+	color: #f96c0a;
+}
+
+/* Статус наличия в подсказке */
+.suggestion-stock {
+	font-size: 11px;
+	font-weight: 500;
+	color: #4ade80;
+	background: rgba(74, 222, 128, 0.1);
+	padding: 2px 10px;
+	border-radius: 20px;
+	flex-shrink: 0;
+	border: 1px solid rgba(74, 222, 128, 0.1);
+}
+
+/* ============================================ */
+/* АДАПТИВ */
+/* ============================================ */
+
+/* Планшеты */
+@media (max-width: 768px) {
+	.search-wrapper {
+		max-width: 100%;
+	}
+
+	.suggestions-dropdown-portal {
+		max-height: 300px !important;
+	}
+
+	.suggestion-item {
+		padding: 8px 12px;
+		gap: 10px;
+	}
+
+	.suggestion-image {
+		width: 32px;
+		height: 32px;
+		font-size: 16px;
+	}
+
+	.suggestion-name {
+		font-size: 13px;
+	}
+
+	.suggestion-details {
+		gap: 8px;
+	}
+
+	.suggestion-price {
+		font-size: 12px;
+	}
+
+	.suggestion-stock {
+		font-size: 10px;
+		padding: 1px 8px;
+	}
+}
+
+/* Мобильные */
+@media (max-width: 480px) {
+	.search-bar-input {
+		font-size: 14px;
+		padding: 10px 12px;
+	}
+
+	.search-bar-btn {
+		padding: 10px 14px;
+	}
+
+	.search-bar-btn svg {
+		width: 18px;
+		height: 18px;
+	}
+
+	.search-bar-clear {
+		font-size: 14px;
+		padding: 6px 2px 6px 6px;
+	}
+
+	.suggestions-dropdown-portal {
+		max-height: 250px !important;
+		border-radius: 8px !important;
+	}
+
+	.suggestion-item {
+		padding: 8px 10px;
+		gap: 8px;
+	}
+
+	.suggestion-image {
+		width: 28px;
+		height: 28px;
+		font-size: 14px;
+	}
+
+	.suggestion-name {
+		font-size: 12px;
+	}
+
+	.suggestion-details {
+		flex-wrap: wrap;
+		gap: 4px 8px;
+	}
+
+	.suggestion-manufacturer {
+		font-size: 10px;
+	}
+
+	.suggestion-price {
+		font-size: 11px;
+	}
+
+	.suggestion-stock {
+		font-size: 9px;
+		padding: 1px 6px;
+	}
+
+	.suggestions-header {
+		padding: 6px 10px;
+	}
+
+	.suggestions-title {
+		font-size: 9px;
+	}
+
+	.suggestions-count {
+		font-size: 9px;
+	}
+}
+
+/* Очень маленькие экраны */
+@media (max-width: 360px) {
+	.search-bar-input {
+		font-size: 13px;
+		padding: 8px 10px;
+	}
+
+	.search-bar-btn {
+		padding: 8px 10px;
+	}
+
+	.search-bar-btn svg {
+		width: 16px;
+		height: 16px;
+	}
+
+	.suggestion-item {
+		padding: 6px 8px;
+	}
+
+	.suggestion-image {
+		width: 24px;
+		height: 24px;
+		font-size: 12px;
+	}
+
+	.suggestion-name {
+		font-size: 11px;
+	}
+}

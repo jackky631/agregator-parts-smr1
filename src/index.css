@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+	background-color: #05141b;
+	color: #f7fbfd;
+	-webkit-font-smoothing: antialiased;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+/* Стили для текста */
+h1 {
+	font-weight: 900;
+	font-size: 48px;
+	letter-spacing: -0.5px;
+}
+
+h2 {
+	font-weight: 700;
+	font-size: 32px;
+	letter-spacing: -0.3px;
+}
+
+h3 {
+	font-weight: 500;
+	font-size: 24px;
+}
+
+p {
+	font-weight: 300;
+	font-size: 16px;
+	line-height: 1.6;
+	color: rgba(247, 251, 253, 0.85);
+}

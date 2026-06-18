@@ -1,0 +1,148 @@
+/* Общие */
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+/* Layout */
+.layout {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+/* ШАПКА */
+/* ШАПКА */
+.header {
+	background: rgba(5, 20, 27, 0.95);
+	backdrop-filter: blur(10px);
+	padding: 14px 0;
+	position: sticky;
+	top: 0;
+	z-index: 100;
+}
+
+.header-inner {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/* ЛОГОТИП — DRILLTHRILL */
+/* ЛОГОТИП — DRILLTHRILL */
+.logo {
+	font-size: 32px;
+	font-weight: 900;
+	text-decoration: none;
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	letter-spacing: -0.5px;
+	transition: transform 0.2s;
+}
+
+.logo:hover {
+	transform: scale(1.02);
+}
+
+.logo-drill {
+	color: #f96c0a;
+	/* оранжевый */
+}
+
+.logo-thrill {
+	color: #f7fbfd;
+	/* белый */
+}
+
+/* НАВИГАЦИЯ */
+.nav {
+	display: flex;
+	gap: 32px;
+	align-items: center;
+}
+
+.nav-link {
+	color: rgba(247, 251, 253, 0.7);
+	text-decoration: none;
+	font-size: 16px;
+	font-weight: 500;
+	transition: all 0.3s;
+	position: relative;
+	padding: 4px 0;
+}
+
+.nav-link::after {
+	content: '';
+	position: absolute;
+	bottom: -2px;
+	left: 0;
+	width: 0;
+	height: 2px;
+	background: #f96c0a;
+	transition: width 0.3s;
+}
+
+.nav-link:hover {
+	color: #f7fbfd;
+}
+
+.nav-link:hover::after {
+	width: 100%;
+}
+
+.cart-link {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.cart-badge {
+	background: #f96c0a;
+	color: #05141b;
+	border-radius: 20px;
+	padding: 0 10px;
+	font-size: 13px;
+	font-weight: 700;
+	line-height: 24px;
+	min-width: 24px;
+	text-align: center;
+	transition: transform 0.2s;
+}
+
+.cart-link:hover .cart-badge {
+	transform: scale(1.1);
+}
+
+/* ОСНОВНОЙ КОНТЕНТ */
+.main {
+	flex: 1;
+	padding: 40px 0;
+	background: #05141b;
+}
+
+/* ПОДВАЛ */
+.footer {
+	background: rgba(5, 20, 27, 0.95);
+	border-top: 1px solid rgba(249, 108, 10, 0.2);
+	padding: 30px 0;
+	text-align: center;
+}
+
+.footer p {
+	color: rgba(247, 251, 253, 0.6);
+	font-weight: 300;
+	font-size: 14px;
+}
+
+.footer-sub {
+	margin-top: 4px;
+	font-size: 13px;
+	color: rgba(247, 251, 253, 0.3);
+}
+
+.footer .highlight {
+	color: #f96c0a;
+	font-weight: 500;
+}

@@ -1,0 +1,81 @@
+/* ============================================ */
+/* УПРАВЛЕНИЕ ПРОДАВЦАМИ */
+/* ============================================ */
+
+.admin-sellers {
+	padding: 0;
+}
+
+.admin-sellers-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 24px;
+}
+
+/* ============================================ */
+/* ФОРМА ПРОДАВЦА */
+/* ============================================ */
+
+.admin-seller-form {
+	background: rgba(247, 251, 253, 0.03);
+	border: 1px solid rgba(247, 251, 253, 0.06);
+	border-radius: 12px;
+	padding: 20px 24px;
+	margin-bottom: 24px;
+}
+
+.admin-seller-form-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 0.7fr 1fr;
+	gap: 16px;
+	align-items: end;
+}
+
+/* ============================================ */
+/* СТАТУС ПРОДАВЦА */
+/* ============================================ */
+
+.admin-status.verified {
+	color: #4ade80;
+	background: rgba(74, 222, 128, 0.1);
+	padding: 2px 12px;
+	border-radius: 20px;
+	font-size: 12px;
+	font-weight: 500;
+}
+
+.admin-status.unverified {
+	color: rgba(247, 251, 253, 0.4);
+	background: rgba(247, 251, 253, 0.05);
+	padding: 2px 12px;
+	border-radius: 20px;
+	font-size: 12px;
+	font-weight: 500;
+}
+
+/* ============================================ */
+/* АДАПТИВ */
+/* ============================================ */
+
+@media (max-width: 1024px) {
+	.admin-seller-form-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+@media (max-width: 768px) {
+	.admin-seller-form-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.admin-sellers-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 12px;
+	}
+
+	.admin-seller-form {
+		padding: 16px;
+	}
+}
